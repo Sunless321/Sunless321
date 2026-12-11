@@ -1,6 +1,6 @@
 ## Hi, I'm Zarif
 
-Student. I build desktop apps for things I actually use.
+Electrical engineering student. I build desktop apps for things I actually use.
 
 ### Projects
 
